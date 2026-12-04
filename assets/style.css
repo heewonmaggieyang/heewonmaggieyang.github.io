@@ -8,18 +8,18 @@
 
 :root {
   color-scheme: light;
-  --ink: #302d29;
-  --muted: #70675f;
-  --blue: #315c4e;
-  --green: #203e34;
-  --line: #ded7cd;
+  --ink: #252d32;
+  --muted: #626d73;
+  --blue: #245f7b;
+  --green: #315c4e;
+  --line: #e1e6e8;
 }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 32px; }
 body {
   margin: 0;
-  background: #faf8f4;
+  background: #fff;
   color: var(--ink);
   font-family: "Prociono", Georgia, "Times New Roman", serif;
   font-size: 18px;
@@ -83,7 +83,7 @@ h1 {
   text-decoration: none;
   transition: background-color 150ms, border-color 150ms;
 }
-.cv-link:hover { background: #f0e9e2; border-color: var(--blue); }
+.cv-link:hover { background: #f3f7f8; border-color: var(--blue); }
 .file-type { color: var(--muted); font-size: 11px; letter-spacing: inherit; }
 .email { display: block; width: fit-content; margin: 16px auto 0; font-size: 15px; text-decoration: none; }
 .email:hover { text-decoration: underline; }
@@ -107,7 +107,7 @@ section > p:last-child { margin-bottom: 0; }
 strong { font-weight: 700; }
 h3 { margin: 0; font-size: 18px; font-weight: 700; line-height: 1.6; }
 .paper + .paper { margin-top: 26px; padding-top: 26px; border-top: 1px solid var(--line); }
-.paper h3 { color: var(--ink); font-size: 20px; font-weight: 400; line-height: 1.5; }
+.paper h3 { color: var(--green); font-size: 20px; font-weight: 400; line-height: 1.5; }
 .coauthors { margin: 7px 0 0; font-style: italic; color: var(--muted); font-size: 15.5px; line-height: 1.7; }
 .paper-links { display: flex; align-items: baseline; flex-wrap: wrap; gap: 14px; margin: 8px 0 0; font-size: 14px; }
 .paper-links a { display: inline-flex; align-items: baseline; gap: 7px; padding: 4px 0; }
