@@ -15,6 +15,16 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/Prociono-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="assets/style.css?v=warm-3">
+  <script>
+    history.scrollRestoration = "manual";
+    const sectionLinks = ["#about", "#working-papers", "#work-in-progress", "#presentations"];
+    if (sectionLinks.includes(location.hash)) {
+      history.replaceState(history.state, "", location.pathname + location.search);
+    }
+    window.addEventListener("pageshow", () => {
+      window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    });
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
